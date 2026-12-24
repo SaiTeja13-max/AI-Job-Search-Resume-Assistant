@@ -4,7 +4,7 @@ An AI-powered career assistant that analyses resumes, evaluates job compatibilit
 
 ## 📌 Project Overview
 
-The AI Job Search & Resume Assistant helps job seekers improve their resumes and discover suitable career opportunities.
+The **AI Job Search & Resume Assistant** helps job seekers improve their resumes and discover suitable career opportunities.
 
 It combines AI-powered resume analysis, automated job searching, skill matching, and career recommendations in one platform.
 
@@ -13,7 +13,7 @@ It combines AI-powered resume analysis, automated job searching, skill matching,
 - **Resume Upload:** Upload PDF resumes and extract text automatically.
 - **Skill Extraction:** Identify technical skills from resumes.
 - **Job Description Analysis:** Compare resumes against job descriptions.
-- **Resume Compatibility:** Calculate job compatibility percentages.
+- **Resume Compatibility:** Calculate resume-to-job compatibility percentages.
 - **AI Resume Analysis:** Identify strengths, weaknesses, and improvement areas.
 - **Automated Job Search:** Search opportunities using resume skills or selected job roles.
 - **Multiple Job Sources:** Aggregate opportunities from Youth4work and JSearch.
@@ -23,6 +23,24 @@ It combines AI-powered resume analysis, automated job searching, skill matching,
 - **Favourite Jobs:** Save and manage interesting opportunities.
 - **Search History:** Track previous job searches.
 - **Resume Improvement:** Get AI-powered suggestions to improve ATS compatibility.
+
+## 📸 Application Screenshots
+
+### 1. Dashboard Overview
+
+![Dashboard](screenshots/Dashboard.png)
+
+### 2. Resume Skills & Job Description Analysis
+
+![Resume Skills and Job Description](screenshots/Resume_skills%20and%20Job_description.png)
+
+### 3. Resume Match Results
+
+![Job Match Results](screenshots/Job%20match%20results.png)
+
+### 4. Recommended Jobs & Internships
+
+![Recommended Jobs](screenshots/Recommended_Jobs.png)
 
 ## 🛠️ Technologies Used
 
@@ -42,7 +60,7 @@ It combines AI-powered resume analysis, automated job searching, skill matching,
 ## 📂 Project Structure
 
 ```text
-AI_Job_Search_Assistant/
+AI_Job_Search_Resume_Assistant/
 │
 ├── agents/
 │   ├── career_agent.py
@@ -58,6 +76,12 @@ AI_Job_Search_Assistant/
 │   ├── jsearch.py
 │   └── resume_parser.py
 │
+├── screenshots/
+│   ├── Dashboard.png
+│   ├── Resume_skills and Job_description.png
+│   ├── Job match results.png
+│   └── Recommended_Jobs.png
+│
 ├── app.py
 ├── requirements.txt
 ├── .gitignore
@@ -67,56 +91,58 @@ AI_Job_Search_Assistant/
 
 ## ⚙️ Installation and Setup
 
-### 1. Clone the repository
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/SaiTeja13-max/AI-Job-Search-Resume-Assistant.git
 ```
 
-### 2. Navigate to the project folder
+### 2. Navigate to the Project Folder
 
 ```bash
 cd AI-Job-Search-Resume-Assistant
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4. Activate the environment
+### 4. Activate the Environment
 
-Windows:
+**Windows:**
 
 ```bash
 .venv\Scripts\activate
 ```
 
-### 5. Install dependencies
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Configure API keys
+### 6. Configure API Keys
 
-Create a `.env` file in the project root:
+Create a `.env` file in the project root directory.
+
+Add your API keys:
 
 ```env
 OPENAI_API_KEY=your_openai_api_key
 JSEARCH_API_KEY=your_jsearch_api_key
 ```
 
-Never upload your actual API keys to GitHub.
+**Important:** Never upload your actual API keys to GitHub.
 
-### 7. Run the application
+### 7. Run the Application
 
 ```bash
 python -m streamlit run app.py
 ```
 
-The application will open in your browser.
+The application will open in your web browser.
 
 ## 🎯 Project Objectives
 
