@@ -29,7 +29,7 @@ It combines AI-powered resume analysis, automated job searching, skill matching,
 ![Dashboard](screen_shots/Dashboard.png)
 
 ### 2. Resume Skills & Job Description Analysis
-![Resume Skills and Job Description](screen_shots/Resume_skills and Job_description.png)
+![Resume Skills and Job Description](screen_shots/Resume_skills_and_Job_description.png)
 
 ### 3. Resume Match Results
 ![Job Match Results](screen_shots/Job_match_results.png)
