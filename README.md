@@ -23,24 +23,19 @@ It combines AI-powered resume analysis, automated job searching, skill matching,
 - **Favourite Jobs:** Save and manage interesting opportunities.
 - **Search History:** Track previous job searches.
 - **Resume Improvement:** Get AI-powered suggestions to improve ATS compatibility.
-
 ## 📸 Application Screenshots
 
 ### 1. Dashboard Overview
-
-![Dashboard](screenshots/Dashboard.png)
+![Dashboard](screen_shots/Dashboard.png)
 
 ### 2. Resume Skills & Job Description Analysis
-
-![Resume Skills and Job Description](screenshots/Resume_skills%20and%20Job_description.png)
+![Resume Skills and Job Description](screen_shots/Resume_skills and Job_description.png)
 
 ### 3. Resume Match Results
-
-![Job Match Results](screenshots/Job%20match%20results.png)
+![Job Match Results](screen_shots/Job_match_results.png)
 
 ### 4. Recommended Jobs & Internships
-
-![Recommended Jobs](screenshots/Recommended_Jobs.png)
+![Recommended Jobs](screen_shots/Recommended_Jobs.png)
 
 ## 🛠️ Technologies Used
 
