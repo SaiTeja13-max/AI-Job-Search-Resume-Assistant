@@ -2,6 +2,9 @@
 
 An AI-powered career assistant that analyses resumes, evaluates job compatibility, discovers relevant job opportunities, and provides intelligent career recommendations.
 
+### 🚀 Live Demo
+[Click here to try the AI Job Search & Resume Assistant](https://ai-job-search-resume-assistant-hdhnqzapp879gvd9ety42mn.streamlit.app/)
+
 ## 📌 Project Overview
 
 The **AI Job Search & Resume Assistant** helps job seekers improve their resumes and discover suitable career opportunities.
